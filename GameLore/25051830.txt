@@ -1,0 +1,25 @@
+PIXELASH — world notes (draft, held together by vibes)
+
+THE WORLD
+Pixelash is a dead city that forgot it was alive. The asphalt cracked open years ago and the forest grew back through it — not reclaiming it, just moving in. Winter came first and never really left; the forest is still frozen mid-bloom, and the mushrooms learned to wear the snow as camouflage because standing out gets you eaten.
+
+WHO THE PLAYER IS
+You are the last lamplighter. Cities used to keep small fires burning at every corner so the night knew where the living were. Yours is the only one left, and it follows you. You don't know why the city emptied. You only know the crows have started following the light — and last week one of them whispered your name in a voice like a loading screen.
+
+THE ENEMIES, NARRATIVELY
+- Crows: honestly? Probably surveillance. Drones that learned to roost. They mob the lamplighter because the light is the only thing on the map still broadcasting a signal. Their "screech" attack is just them trying to break the connection.
+- Skeletons: the lamplighters who came before you. They don't remember being people. They only remember the route — patrol the dead streets, relight nothing, forever. They attack because light is the one thing they can't have anymore.
+- Ice golems: the winter itself, given legs. Slow, patient, made of the same cold that froze the forest mid-bloom. They don't hate you. They just exist, and existing is enough.
+- Camouflaging mushrooms: not natural. Something planted them — or they planted themselves — to hide the things that come out at night. Some of them are friendly. Some of them are the thing they were hiding from. You never know until you touch them.
+- Wolves: the forest's immune system. They only hunt what threatens the balance — which lately includes you, because your light is too bright and draws everything toward it.
+
+FEEL
+Cold. Quiet. The kind of quiet where you can hear your own footsteps echo off buildings that have no one left to hear them. Every biome is a memory the city hasn't finished forgetting.
+
+EARLY-GAME TEXT / SIGNS
+- Loading screen: "The city is asleep. Keep it that way."
+- First street sign: "LAST LAMPLIGHTER ->"
+- A frozen billboard, half-buried in snow: "REMEMBER TO EXTINGUISH ALL FLAMES BEFORE LOCKING UP"
+- Inner thought on entering the forest: "The trees remember the city. The city doesn't remember itself."
+- Mushroom patch sign, hand-painted: "IF IT LOOKS LIKE A MUSHROOM AND ACTS LIKE A WOLF, IT'S A WOLF."
+- On defeating the first skeleton: "It was only following orders. So are you."
